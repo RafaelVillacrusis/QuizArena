@@ -80,3 +80,8 @@ The setup script applies `schema.sql`, including foreign keys, indexes, and the 
 Quiz edits create a new current question set and retain prior question and answer rows so completed sessions, answers, and scores remain intact. Game sessions keep the quiz title from when they were created, and games started after an edit load the latest current questions. Run `npm run db:setup` to apply the idempotent question-version and historical-title migration to an existing database.
 
 The admin dashboard is available to provisioned admin accounts and uses live user, quiz, session, and database data.
+
+## Project Documents
+
+- [AI Prompts Documentation](AI_PROMPTS.md)
+- [Individual Contribution Report](CONTRIBUTIONS.md)
